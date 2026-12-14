@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>ILMORA — The Universe of Knowledge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="ILMORA bosh sahifa">
+      <span class="brand-mark">I</span><span>ILMORA</span>
+    </a>
+    <nav class="nav" id="mainNav">
+      <a href="#subjects" data-i18n="navSubjects">Fanlar</a>
+      <a href="#languages" data-i18n="navLanguages">Til markazi</a>
+      <a href="#competitions" data-i18n="navCompetitions">Musobaqalar</a>
+      <a href="#about" data-i18n="navAbout">Biz haqimizda</a>
+    </nav>
+    <div class="header-actions">
+      <select id="languageSelect" class="language-select" aria-label="Interface language">
+        <option value="uz">UZ</option><option value="ru">RU</option><option value="en">EN</option>
+      </select>
+      <a class="btn btn-quiet login-link" href="#profile" data-i18n="login">Kirish</a>
+      <a class="btn btn-primary header-cta" href="#subjects" data-i18n="startLearning">O‘qishni boshlash <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="eyebrow">BILIM OLAMIGA XUSH KELIBSIZ</span></div>
+        <h1 data-i18n="heroTitle">Bilim sari yo‘lingiz<br><span class="gradient-text">shu yerdan boshlanadi.</span></h1>
+        <p class="hero-description" data-i18n="heroDescription">Maktab fanlarini o‘rganing, yangi tillarni kashf eting va bilimlaringizni qiziqarli bellashuvlarda sinab ko‘ring.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-large" href="#subjects" data-i18n="exploreSubjects">Fanlarni kashf etish <span>→</span></a>
+          <a class="btn btn-outline btn-large" href="quiz.html" data-i18n="joinCompetition">Musobaqaga qo‘shilish</a>
+        </div>
+        <div class="hero-note"><span class="avatar-stack"><i>📘</i><i>🧪</i><i>🌍</i></span><span data-i18n="heroNote">O‘rganish, mashq qilish va rivojlanish — bir platformada.</span></div>
+      </div>
+      <div class="hero-art" aria-label="ILMORA learning illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="planet planet-main"><span>✦</span></div>
+        <div class="float-card float-card-top"><span class="float-icon purple">✧</span><div><b>7</b><small data-i18n="languagesCount">ta til</small></div></div>
+        <div class="float-card float-card-left"><span class="float-icon mint">⌘</span><div><b>∞</b><small data-i18n="knowledge">bilim imkoniyati</small></div></div>
+        <div class="float-card float-card-bottom"><span class="float-icon orange">✎</span><div><b>01</b><small data-i18n="yourJourney">sizning yo‘lingiz</small></div></div>
+        <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div><div class="spark spark-three">·</div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap">
+      <div><strong>3</strong><span data-i18n="interfaceLanguages">interfeys tili</span></div>
+      <div><strong>7</strong><span data-i18n="learnLanguages">o‘rganiladigan til</span></div>
+      <div><strong>1–11</strong><span data-i18n="schoolGrades">maktab sinflari</span></div>
+      <div><strong>∞</strong><span data-i18n="growth">rivojlanish imkoniyati</span></div>
+    </section>
+
+    <section class="section-wrap content-section" id="subjects">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="learningSpace">O‘RGANISH MAYDONI</span></div>
+          <h2 data-i18n="subjectsTitle">Har bir qiziqish uchun <span class="gradient-text">yangi imkoniyat.</span></h2>
+          <p data-i18n="subjectsDesc">Maktab fanlarini tartibli o‘rganing va o‘z bilimlaringizni mustahkamlang.</p>
+        </div>
+        <a class="text-link" href="#subjects" data-i18n="viewAll">Barcha fanlar <span>↗</span></a>
+      </div>
+      <div class="filter-row" id="gradeFilters">
+        <button class="filter-chip active" data-grade="all" data-i18n="allGrades">Barcha sinflar</button>
+        <button class="filter-chip" data-grade="preschool" data-i18n="preschool">Maktabgacha</button>
+        <button class="filter-chip" data-grade="1-4">1–4</button>
+        <button class="filter-chip" data-grade="5-7">5–7</button>
+        <button class="filter-chip" data-grade="8-11">8–11</button>
+      </div>
+      <div class="subject-grid" id="subjectGrid">
+        <a class="subject-card card-violet" href="quiz.html" data-grades="preschool 1-4 5-7 8-11"><span class="subject-icon">∑</span><span class="card-arrow">↗</span><small data-i18n="subjectMath">ANIQ FANLAR</small><h3 data-i18n="math">Matematika</h3><p data-i18n="mathDesc">Mantiq, hisoblash va masalalar.</p></a>
+        <a class="subject-card card-blue" href="quiz.html" data-grades="1-4 5-7 8-11"><span class="subject-icon">⚛</span><span class="card-arrow">↗</span><small data-i18n="subjectScience">TABIIY FANLAR</small><h3 data-i18n="science">Tabiiy fanlar</h3><p data-i18n="scienceDesc">Tabiat va atrofimizdagi olam.</p></a>
+        <a class="subject-card card-green" href="quiz.html" data-grades="5-7 8-11"><span class="subject-icon">⌬</span><span class="card-arrow">↗</span><small data-i18n="subjectLife">HAYOT FANLARI</small><h3 data-i18n="biology">Biologiya</h3><p data-i18n="biologyDesc">Tirik organizmlar va hayot.</p></a>
+        <a class="subject-card card-orange" href="quiz.html" data-grades="5-7 8-11"><span class="subject-icon">◉</span><span class="card-arrow">↗</span><small data-i18n="subjectUniverse">KOINOT</small><h3 data-i18n="astronomy">Astronomiya</h3><p data-i18n="astronomyDesc">Sayyoralar, yulduzlar va koinot.</p></a>
+        <a class="subject-card card-pink" href="quiz.html" data-grades="5-7 8-11"><span class="subject-icon">⚗</span><span class="card-arrow">↗</span><small data-i18n="subjectMatter">MODDALAR OLAMI</small><h3 data-i18n="chemistry">Kimyo</h3><p data-i18n="chemistryDesc">Elementlar va kimyoviy jarayonlar.</p></a>
+        <a class="subject-card card-cyan" href="quiz.html" data-grades="5-7 8-11"><span class="subject-icon">ϟ</span><span class="card-arrow">↗</span><small data-i18n="subjectEnergy">ENERGIYA</small><h3 data-i18n="physics">Fizika</h3><p data-i18n="physicsDesc">Kuch, harakat va energiya.</p></a>
+        <a class="subject-card card-gold" href="quiz.html" data-grades="1-4 5-7 8-11"><span class="subject-icon">文</span><span class="card-arrow">↗</span><small data-i18n="subjectHumanities">GUMANITAR FANLAR</small><h3 data-i18n="history">Tarix</h3><p data-i18n="historyDesc">O‘tmish, voqealar va meros.</p></a>
+        <a class="subject-card card-slate" href="quiz.html" data-grades="1-4 5-7 8-11"><span class="subject-icon">⌨</span><span class="card-arrow">↗</span><small data-i18n="subjectDigital">RAQAMLI OLAM</small><h3 data-i18n="informatics">Informatika</h3><p data-i18n="informaticsDesc">Texnologiya va dasturlash asoslari.</p></a>
+      </div>
+    </section>
+
+    <section class="language-section" id="languages">
+      <div class="section-wrap language-layout">
+        <div class="language-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="languageCenter">TIL O‘RGANISH MARKAZI</span></div>
+          <h2 data-i18n="languageTitle">Yangi til. <span class="gradient-text">Yangi ufqlar.</span></h2>
+          <p data-i18n="languageDesc">Harflardan boshlab suhbatgacha — bosqichma-bosqich, mashqlar va takrorlash bilan o‘rganing.</p>
+          <a href="#languageList" class="btn btn-primary btn-large" data-i18n="chooseLanguage">Tilni tanlash <span>→</span></a>
+          <div class="learning-path"><span>01</span><i></i><span>02</span><i></i><span>03</span><i></i><span>04</span><small data-i18n="learningPath">Alifbo · So‘zlar · Gaplar · Suhbat</small></div>
+        </div>
+        <div class="language-cards" id="languageList">
+          <a href="#profile" class="language-card"><span class="flag">🇺🇿</span><span><b data-i18n="uzbek">O‘zbek tili</b><small>O‘zbekcha</small></span><span class="card-arrow">↗</span></a>
+          <a href="#profile" class="language-card"><span class="flag">🇬🇧</span><span><b data-i18n="english">Ingliz tili</b><small>English</small></span><span class="card-arrow">↗</span></a>
+          <a href="#profile" class="language-card"><span class="flag">🇷🇺</span><span><b data-i18n="russian">Rus tili</b><small>Русский</small></span><span class="card-arrow">↗</span></a>
+          <a href="#profile" class="language-card"><span class="flag">🇰🇷</span><span><b data-i18n="korean">Koreys tili</b><small>한국어</small></span><span class="card-arrow">↗</span></a>
+          <a href="#profile" class="language-card"><span class="flag">🇸🇦</span><span><b data-i18n="arabic">Arab tili</b><small>العربية</small></span><span class="card-arrow">↗</span></a>
+          <a href="#profile" class="language-card"><span class="flag">🇫🇷</span><span><b data-i18n="french">Fransuz tili</b><small>Français</small></span><span class="card-arrow">↗</span></a>
+          <a href="#profile" class="language-card"><span class="flag">🇯🇵</span><span><b data-i18n="japanese">Yapon tili</b><small>日本語</small></span><span class="card-arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section" id="competitions">
+      <div class="competition-panel">
+        <div class="competition-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="challenge">BILIMINGIZNI SINANG</span></div>
+          <h2 data-i18n="competitionTitle">Bilim bellashuvi<br><span class="gradient-text">boshlanishiga tayyormisiz?</span></h2>
+          <p data-i18n="competitionDesc">Xona yarating yoki do‘stlaringiz yuborgan kod orqali qo‘shiling. Jamoa bo‘lib yoki yakka tartibda bellashing.</p>
+          <a href="quiz.html" class="btn btn-primary btn-large" data-i18n="openCompetition">Musobaqani ochish <span>↗</span></a>
+        </div>
+        <div class="competition-visual"><div class="trophy">🏆</div><div class="score-pill score-one">+20 XP</div><div class="score-pill score-two">TOP 10</div><div class="score-pill score-three">✦</div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section" id="profile">
+      <div class="profile-preview">
+        <div class="profile-symbol">◎</div><div><div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="yourProfile">SIZNING MAYDONINGIZ</span></div><h2 data-i18n="profileTitle">Shaxsiy rivojlanish sahifasi</h2><p data-i18n="profileDesc">Keyingi bosqichda shaxsiy profil, avatar, o‘quv natijalari, XP va yutuqlar shu yerda jamlanadi.</p></div>
+        <span class="coming-soon" data-i18n="comingSoon">Keyingi bosqich</span>
+      </div>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div><div class="eyebrow"><span class="eyebrow-dot"></span>ILMORA</div><h2 data-i18n="aboutTitle">Explore. Learn. Become.</h2></div>
+      <p data-i18n="aboutDesc">Bilim olishni qiziqarli, tushunarli va hammabop qilish uchun yaratilayotgan ta’lim platformasi.</p>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">I</span><span>ILMORA</span></a><span data-i18n="footerText">The Universe of Knowledge</span><span>© 2026 ILMORA</span></footer>
+  <script src="/js/app.js"></script>
+</body>
+</html>
